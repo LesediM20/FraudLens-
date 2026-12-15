@@ -1,4 +1,4 @@
-# 🔍 FraudLens — Credit Card Fraud Detection
+# 🔍 FraudLens - Credit Card Fraud Detection
 
 ### Handling extreme class imbalance with tree-based models, SMOTE, and cost-sensitive evaluation
 
